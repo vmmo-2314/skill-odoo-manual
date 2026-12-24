@@ -41,7 +41,7 @@ Documenta cualquier proceso de tu Odoo abierto en Chrome:
 ## Requisitos
 
 - Un agente de IA compatible con skills (`SKILL.md`): **Google Antigravity**, **Claude Code**, **Cursor**, **Windsurf**, **Codex CLI**, etc.
-- El puente de navegador **[`antigravity-bridge-chrome`](https://github.com/vmmo2314/antigravity-bridge-chrome)** instalado y conectado a tu Chrome con una sesión de Odoo abierta.
+- El puente de navegador **[`antigravity-bridge-chrome`](https://github.com/vmmo2314/antigravity-bridge-chrome)** instalado y conectado a tu Chrome con una sesión de Odoo abierta. La skill lo necesita para controlar el navegador y tomar las capturas; sin él no puede generar manuales. Si no lo tienes, sigue su [guía de instalación](https://github.com/vmmo2314/antigravity-bridge-chrome#instalación).
 
 ---
 

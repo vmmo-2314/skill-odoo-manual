@@ -9,6 +9,8 @@ description: >-
 
 # Generador de Manuales Odoo (`odoo-manual`)
 
+**Requisito:** las herramientas `chrome_*` de `agy-chrome`. Si no están disponibles, detente e indica al usuario que instale el puente desde https://github.com/vmmo2314/antigravity-bridge-chrome; no lo instales sin que lo pida.
+
 Cuando el usuario pida documentar un proceso en Odoo:
 
 1. **Lee la plantilla:** `template.html` (en el mismo directorio de esta skill) y **resuelve la marca** como indica la sección «Identidad de marca».
@@ -79,7 +81,7 @@ Si el usuario pide la ayuda de la skill (`/odoo-manual help`, «ayuda»), muestr
 
 > **odoo-manual**: manuales de procesos en Odoo con capturas numeradas, en HTML listo para PDF.
 >
-> **Requisitos:** Odoo abierto en Chrome con sesión iniciada y `agy-chrome` conectado.
+> **Requisitos:** Odoo abierto en Chrome con sesión iniciada y `agy-chrome` conectado (https://github.com/vmmo2314/antigravity-bridge-chrome).
 >
 > **Crear un manual:** «Hazme el manual de recepción de compras en Odoo».
 >
